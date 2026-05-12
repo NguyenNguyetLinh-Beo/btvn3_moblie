@@ -75,6 +75,8 @@ Yêu cầu:
 1 ảnh cá nhân
 1 video (YouTube embed)
 1 audio (có thể nhúng mp3 hoặc soundcloud)
+<img width="1809" height="834" alt="image" src="https://github.com/user-attachments/assets/483e4960-0a00-4dc8-92fa-0ae3ae3c45e0" />
+
 Bài 2: Giới thiệu ngành học
 
 Ví dụ: Công nghệ thông tin / Điện lạnh / Hệ thống thông tin
